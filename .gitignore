@@ -1,0 +1,23 @@
+# Ignore standard executables
+*.exe
+*.out
+*.o
+*.app
+
+# --- Precompiled Headers ---
+*.gch
+
+# --- Input / Output Files ---
+in.txt
+out.txt
+# Optional: Ignore other common test case extensions
+*.in
+*.ans
+
+# --- IDE and OS Files ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+main.cpp
